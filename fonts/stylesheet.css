@@ -1,0 +1,13 @@
+@font-face {
+    font-family: 'BoomBox 2';
+    src: url('BoomBox-2.eot');
+    src: url('BoomBox-2.eot?#iefix') format('embedded-opentype'),
+        url('BoomBox-2.woff2') format('woff2'),
+        url('BoomBox-2.woff') format('woff'),
+        url('BoomBox-2.ttf') format('truetype'),
+        url('BoomBox-2.svg#BoomBox-2') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
